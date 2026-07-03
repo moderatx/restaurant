@@ -1,0 +1,5 @@
+type,id,name,price,category,available,extra1,extra2
+FOOD,1,Margherita Pizza,8.5,Main Course,true,15,true
+FOOD,2,Chicken Burger,7.25,Main Course,true,12,false
+DRINK,3,Orange Juice,3.0,Beverage,true,Medium,true
+DRINK,4,Hot Tea,2.5,Beverage,true,Cup,false
